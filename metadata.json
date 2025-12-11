@@ -1,0 +1,7 @@
+{
+  "name": "WanderFlow",
+  "description": "A smart tourism redistribution platform that uses AI to create balanced itineraries featuring both landmarks and local hidden gems to boost the wider tourism economy.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
